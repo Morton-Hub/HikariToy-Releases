@@ -1,7 +1,7 @@
 {
-  "versionCode": 8000169,
-  "versionName": "0.8.0-dev.169",
-  "apkUrl": "https://github.com/Morton-Hub/HikariToy-Releases/releases/download/dev-169/HikariToy-development.apk",
-  "sha256": "ae160c4405ad3bfbf8b929a8da876f93fa19494a3f2722c11987eb79dfa0324b",
-  "changelog": "HikariToy 0.8.0-dev.169 :\n• Pré-télécharger les spritesheets Hoenn hors partie"
+  "versionCode": 8000170,
+  "versionName": "0.8.0-dev.170",
+  "apkUrl": "https://github.com/Morton-Hub/HikariToy-Releases/releases/download/dev-170/HikariToy-development.apk",
+  "sha256": "62e3549116881ae6605ecfce4799fae336e5984ca2654143b6cebe2293c9f1e6",
+  "changelog": "HikariToy 0.8.0-dev.170 : corrections internes, sans nouveauté visible."
 }
